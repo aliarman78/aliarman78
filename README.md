@@ -2,6 +2,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ali%20Arman-0A66C2?style=flat-square)](https://www.linkedin.com/in/aliarman78/)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0009--2672--5484-507D16?style=flat-square)](https://orcid.org/0009-0009-2672-5484)
+[![Academic CV](https://img.shields.io/badge/Academic_CV-PDF-142D44?style=flat-square)](https://github.com/aliarman78/aliarman78/blob/main/Ali_Arman_Academic_CV.pdf)
 
 I'm **Ali Arman**, a master's student in Transportation Engineering at **Chang'an University** in Xi'an, China. I hold a bachelor's degree in **Computer Science and Technology** from Weifang University of Science and Technology.
 
